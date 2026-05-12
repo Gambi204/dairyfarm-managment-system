@@ -368,7 +368,7 @@ Add downloadable reports for:
 
 ---
 
-## 📁 Suggested Project Structure
+## 📁 Project Structure
 
 ```bash
 MaziwaFarm/
